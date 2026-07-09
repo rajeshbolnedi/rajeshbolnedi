@@ -24,6 +24,8 @@ I'm Rajesh Bolnedi, a Software Engineer and AI Engineer who loves turning comple
 - [Python Certification](https://www.coursera.org/account/accomplishments/verify/HZDPFLA9Y8A5)
 - [Java Certification](https://catalog-education.oracle.com/ords/certview/sharebadge?id=C5F708043947313A58A6C5B1C036429CE54367143E8E135A6170DD6CD9B86ABB)
 - [Microsoft Azure Fundamentals](https://www.credly.com/badges/98be41e9-249b-486f-b30e-c7e496a4842c/)
+- [JavaScript Certification](https://www.coursera.org/account/accomplishments/verify/RTVQN2Y2RG3B)
+- [Solving Problems with Software](https://www.coursera.org/account/accomplishments/verify/M7QY8HB74PNP)
 
 ### 📚 Publications
 
