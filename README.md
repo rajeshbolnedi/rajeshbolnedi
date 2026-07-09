@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3192,100:1BFFFF&height=200&section=header&text=Hi%20There!%20I'm%20Rajesh%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-<img src="https://komarev.com/ghpvc/?username=rajeshbolnedi&label=Profile%20Views&color=2E3192&style=flat" alt="profile views"/>
+<img src="https://komarev.com/ghpvc/?username=rajeshbolnedi&label=Profile%20Views&color=2E3192&style=flat&base=5000" alt="profile views"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=1BFFFF&center=true&vCenter=true&width=600&lines=Software+Engineer+%7C+AI+Engineer;Building+RAG+Pipelines+%26+AI+Agents;LangChain+%7C+GPT-4+%7C+Java+%7C+Spring+Boot;Cloud-Native+MLOps+on+AWS+%26+Azure" alt="Typing SVG" /></a>
 
@@ -56,32 +56,6 @@ I'm Rajesh Bolnedi, a Software Engineer and AI Engineer who loves turning comple
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-
-## 📊 GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=rajeshbolnedi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rajeshbolnedi&theme=tokyonight&hide_border=true" width="49%" />
-</div>
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeshbolnedi&layout=compact&theme=tokyonight&hide_border=true" width="60%" />
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=rajeshbolnedi&theme=darkhub&no-frame=true&row=1&column=7" width="100%"/>
-</div>
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajeshbolnedi)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajeshbolnedi)
-
-</div>
 
 <p align="center"><i>Thanks for stopping by — always open to connecting on interesting AI and engineering projects!</i></p>
 
