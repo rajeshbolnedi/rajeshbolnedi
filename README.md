@@ -21,7 +21,10 @@ I'm Rajesh Bolnedi, a Software Engineer and AI Engineer who loves turning comple
 
 - [AWS Certified Solutions Architect](https://www.credly.com/badges/f90ad683-2c42-478a-905f-35b19a6aaaa3/linked_in_profile)
 - [AWS Certified AI Practitioner](https://www.credly.com/badges/4a2cb4c6-86ae-436d-83ad-98d86194e666)
-- [Python Certification](https://www.coursera.org/account/accomplishments/verify/HZDPFLA9Y8A5)
+- Python Certifications
+  - [Python Certification](https://www.coursera.org/account/accomplishments/verify/HZDPFLA9Y8A5)
+  - [Python Classes and Inheritance](https://www.coursera.org/account/accomplishments/verify/SBH9C4XWSZVF)
+  - [Python Functions, Files, and Dictionaries](https://www.coursera.org/account/accomplishments/verify/AB2JUTAQ7EEK)
 - [Java Certification](https://catalog-education.oracle.com/ords/certview/sharebadge?id=C5F708043947313A58A6C5B1C036429CE54367143E8E135A6170DD6CD9B86ABB)
 - [Microsoft Azure Fundamentals](https://www.credly.com/badges/98be41e9-249b-486f-b30e-c7e496a4842c/)
 - [JavaScript Certification](https://www.coursera.org/account/accomplishments/verify/RTVQN2Y2RG3B)
